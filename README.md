@@ -1,10 +1,12 @@
-## Interesting Article on SWE - Rohan Malhotra
+## Interesting Article on SWE Adaptation- Rohan Malhotra
 
 **Article**
 
-[Beyond the code: Preparing software engineers for the AI era]
+Beyond the code: Preparing software engineers for the AI era
+by Dr. Qusay H. Mahmoud
+
 [https://news.ontariotechu.ca/archives/2026/01/beyond-the-code-preparing-software-engineers-for-the-ai-era.php]
-by [Dr. Qusay H. Mahmoud]
+
 
 **My Response**
 
